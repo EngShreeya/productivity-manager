@@ -55,3 +55,46 @@ src/
   assets/
     images/
 ```
+---
+
+## ⚙️ Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/EngShreeya/productivity-manager.git
+cd productivity-manager
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Open in browser:
+
+http://localhost:5173
+
+---
+
+
+## 📈 Future Improvements
+
+- Add dark mode support  
+- Integrate authentication system  
+- Connect with backend APIs  
+- Add real productivity dashboard  
+- Improve animations and UI polish  
+
+
+## 👨‍💻 Author
+
+Shreeya Agarwal  
+GitHub: https://github.com/EngShreeya
